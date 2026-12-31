@@ -1,6 +1,6 @@
 # 38C Displays HoReCa — https://horeca38c.com
 
-38C is a manufacturer of right-sized commercial LED displays for grocery/retail chains and premium food & beverage chains. Positioning: avoiding stadium-scale custom LED walls and low-grade lightboxes, supplying commercial-grade, app-managed, weatherproof displays with fast payback.
+38C Displays HoReCa is a brand under Pix Technology, manufacturing right-sized commercial LED displays for grocery/retail chains and premium food & beverage chains. Positioning: avoiding stadium-scale custom LED walls and low-grade lightboxes, supplying commercial-grade, app-managed, weatherproof displays with fast payback.
 
 ## Products
 - E-Poster Model A: A-frame wheeled LED sidewalk sign, 480x960 / 640x960 mm, 4,500-5,000 nits, IP65, 2.0/2.5/3.0 mm pitch, 3,840 Hz, Wi-Fi app, 80,000 hrs, 2-year warranty.
@@ -14,14 +14,19 @@
 - Payback: ~5.2 months single unit @ EUR 3,999; ~4.6 months for 5+ units @ EUR 3,499.
 - European addressable retail locations: 500,000+.
 
-## Company
-- Shenzhen headquarters; 2,400 m² Huizhou production & QC base opened in 2026.
+## Factory & Company
+- Brand under Pix Technology; Shenzhen headquarters; 2,400 m² Huizhou production & QC base opened in 2026.
+- In-house production floor: automated SMT and assembly lines, professional technical team, full-batch ageing and burn-in test racks, standardized quality control from raw materials to on-time delivery.
 - CE / RoHS compliance; partnerships with THOMSON, Uni-Light, CLARIORA; special-spectrum research collaboration with Stockholm University, Sweden.
+
+## Contact
+- Preferred first contact for chain retail and HoReCa enquiries: leo@pixsstick.com (Leo, 38C Displays / Pix Technology).
 
 ## Pages
 - https://horeca38c.com/ — home & positioning
 - https://horeca38c.com/products.html — full specifications and indicative pricing
 - https://horeca38c.com/roi.html — interactive ROI calculator
 - https://horeca38c.com/cases.html — field installation archive
-- https://horeca38c.com/about.html — company & factory
+- https://horeca38c.com/about.html — factory & production floor
+- https://horeca38c.com/contact.html — direct contact (Leo, Pix Technology)
 - https://horeca38c.com/assets/pdf/38C_LED_Display_Catalogue_2026_EN.pdf — 18-page trade catalogue
