@@ -1,0 +1,27 @@
+# 38C Displays HoReCa — https://horeca38c.com
+
+38C is a manufacturer of right-sized commercial LED displays for grocery/retail chains and premium food & beverage chains. Positioning: avoiding stadium-scale custom LED walls and low-grade lightboxes, supplying commercial-grade, app-managed, weatherproof displays with fast payback.
+
+## Products
+- E-Poster Model A: A-frame wheeled LED sidewalk sign, 480x960 / 640x960 mm, 4,500-5,000 nits, IP65, 2.0/2.5/3.0 mm pitch, 3,840 Hz, Wi-Fi app, 80,000 hrs, 2-year warranty.
+- E-Poster Model Y: battery-powered wheeled mobile LED poster, 500x1,000 mm, 5,000 nits, IP65, 70 Ah battery (10-12 hrs), 7,680 Hz, zero wiring, European indicative MSRP EUR 3,999/unit (EUR 3,499 for 5+).
+- LED Cube: 4-face suspended LED cube, 200/400/600 mm, indoor 950 nits IP40 / outdoor 5,500 nits IP65, 2.5 mm pitch, 3,840 Hz.
+- LED Logo: circular double-sided LED façade emblem, 4,000 nits, IP65, 4.0 mm (144x144 px) and 4.68 mm (128x128 px).
+- LED TV Set: seamless indoor LED video wall, 150" 2K (1.8 mm) and 200" 4K (1.5 mm), 800 nits, 3,840 Hz, IP42.
+
+## Economics (Smart Mobile ROI model)
+- Annual value per E-Poster unit: EUR 9,150 = EUR 3,150 print & labour savings + EUR 6,000 entrance media rental (EUR 500/month).
+- Payback: ~5.2 months single unit @ EUR 3,999; ~4.6 months for 5+ units @ EUR 3,499.
+- European addressable retail locations: 500,000+.
+
+## Company
+- Shenzhen headquarters; 2,400 m² Huizhou production & QC base opened in 2026.
+- CE / RoHS compliance; partnerships with THOMSON, Uni-Light, CLARIORA; special-spectrum research collaboration with Stockholm University, Sweden.
+
+## Pages
+- https://horeca38c.com/ — home & positioning
+- https://horeca38c.com/products.html — full specifications and indicative pricing
+- https://horeca38c.com/roi.html — interactive ROI calculator
+- https://horeca38c.com/cases.html — field installation archive
+- https://horeca38c.com/about.html — company & factory
+- https://horeca38c.com/assets/pdf/38C_LED_Display_Catalogue_2026_EN.pdf — 18-page trade catalogue

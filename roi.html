@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROI Calculator — Model A &amp; Model Y Economics | 38C Displays HoReCa</title>
+<meta name="description" content="Calculate the payback and two-year return of 38C Model A and Model Y LED posters: eliminate print and labour costs and earn €500/month from entrance brand media rental.">
+<link rel="canonical" href="https://horeca38c.com/roi.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://horeca38c.com/roi.html">
+<meta property="og:title" content="The Economics of Model A &amp; Model Y — 38C Displays HoReCa">
+<meta property="og:description" content="€9,150 annual value per E-Poster unit, ~5.2 months payback. Run your own chain rollout numbers.">
+<meta property="og:image" content="https://horeca38c.com/assets/img/model_y_landscape.jpg">
+<link rel="icon" href="/assets/img/38c_logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-in">
+    <a class="brand" href="/" aria-label="38C Displays HoReCa home">
+      <img src="/assets/img/38c_logo.png" alt="38C Displays HoReCa logo" width="92">
+      <span class="brand-txt">LED Display<br>Solutions</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/products.html">Products</a>
+      <a href="/roi.html" class="active">Economics</a>
+      <a href="/cases.html">Cases</a>
+      <a href="/about.html">Company</a>
+    </nav>
+    <a class="header-link" href="/assets/pdf/38C_LED_Display_Catalogue_2026_EN.pdf" download>Trade Catalogue ↓</a>
+    <button class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="/">Home</a> <span>/</span> <span>Economics</span></div>
+      <div class="eyebrow" style="color:var(--accent-l)">Smart Mobile LED Display · Model A &amp; Model Y</div>
+      <h1 class="d1">The screen that earns<br>its own rent.</h1>
+      <p>Europe's retail landscape includes 500,000+ potential locations primed for digital transformation. Static print is the hidden cost holding them back — and the entrance is an untapped media asset.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="kpis reveal" style="margin-top:0">
+        <div class="kpi" style="color:var(--ink);border-color:var(--line)"><b style="color:var(--accent)">€9,150</b><span>Annual value per unit</span></div>
+        <div class="kpi" style="color:var(--ink);border-color:var(--line)"><b style="color:var(--accent)">~5.2 mo</b><span>Payback · 1 unit @ €3,999</span></div>
+        <div class="kpi" style="color:var(--ink);border-color:var(--line)"><b style="color:var(--accent)">~4.6 mo</b><span>Payback · 5+ units @ €3,499</span></div>
+        <div class="kpi" style="color:var(--ink);border-color:var(--line)"><b style="color:var(--accent)">2 yrs</b><span>Full warranty coverage</span></div>
+      </div>
+
+      <div class="sh compact reveal">
+        <div><div class="eyebrow">Run Your Own Numbers</div><h2 class="d2">Interactive ROI model.</h2></div>
+        <div class="right">Adjust fleet size, hardware cost, media rental and print/labour savings to reflect your market and location mix. Calculations run locally in your browser.</div>
+      </div>
+
+      <div class="calc reveal" id="roi-calc">
+        <div>
+          <div class="field">
+            <label for="r-units">Number of units <b id="o-units">1</b></label>
+            <input id="r-units" type="range" min="1" max="100" step="1" value="1">
+            <small>One display per pilot store, or a full chain fleet.</small>
+          </div>
+          <div class="field">
+            <label for="r-price">Hardware cost per unit <b id="o-price">€3,999</b></label>
+            <input id="r-price" type="range" min="3000" max="6600" step="50" value="3999">
+            <small>Model Y European MSRP €3,999; 5+ units from €3,499.</small>
+          </div>
+          <div class="field">
+            <label for="r-rent">Entrance ad rental / month <b id="o-rent">€500</b></label>
+            <input id="r-rent" type="range" min="0" max="1000" step="25" value="500">
+            <small>Indicative €500/month for a prime brand position.</small>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label for="r-save">Print &amp; labour saved / year <b id="o-save">€3,150</b></label>
+            <input id="r-save" type="range" min="0" max="6000" step="50" value="3150">
+            <small>Conservative 38C model: €1,600 print/logistics + €1,600 labour, modelled at €3,150.</small>
+          </div>
+        </div>
+        <div class="calc-out">
+          <div class="out-main">
+            <div class="mono">Total annual value created</div>
+            <b id="o-annual">€9,150</b>
+            <p class="muted" style="margin-top:12px;font-size:13.5px">Combined cost savings and media income across your fleet, every trading year.</p>
+          </div>
+          <div class="out-grid">
+            <div><b id="o-payback">5.2 mo</b><span>Estimated payback period</span></div>
+            <div><b id="o-net2">€14,301</b><span>Net benefit within 2 years</span></div>
+          </div>
+          <div class="bars">
+            <div class="mono" style="margin-bottom:16px">Cumulative financial value vs. hardware cost</div>
+            <div class="bar-row"><span>Month 0 · Hardware</span><div class="bar-track"><div class="bar-fill" id="b-capex" style="width:22%"></div></div><b id="v-capex">€3,999</b></div>
+            <div class="bar-row"><span>Month 6 · Value</span><div class="bar-track"><div class="bar-fill acc" id="b-6" style="width:25%"></div></div><b id="v-6">€4,575</b></div>
+            <div class="bar-row"><span>Month 12 · Year 1</span><div class="bar-track"><div class="bar-fill acc" id="b-12" style="width:50%"></div></div><b id="v-12">€9,150</b></div>
+            <div class="bar-row"><span>Month 24 · Warranty</span><div class="bar-track"><div class="bar-fill acc" id="b-24" style="width:100%"></div></div><b id="v-24">€18,300</b></div>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Indicative European trade pricing and financial model based on 38C's Smart Mobile ROI &amp; Solution presentation. Cost savings reflect €1,600 print/logistics and €1,600 labour (conservatively modelled at €3,150/year). Ad income assumes €500/month media rental; actual rates vary by location and advertiser. Volume pricing from €3,499/unit (5+ units); optional battery-care programme €199/unit/year. Final offer subject to configuration and order volume.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="split reveal">
+        <div>
+          <div class="eyebrow">The 38C Answer</div>
+          <h2 class="d2" style="margin-top:16px">Zero wiring.<br>Zero downtime drama.</h2>
+          <p class="muted" style="margin-top:18px;font-size:14.5px;line-height:1.7">Model Y's 70 Ah battery and wheeled chassis remove power sockets, exposed cables, fire-safety permits and electrician call-outs. Move the screen to a high-traffic zone the moment demand spikes — and deploy a new store without waiting for construction works.</p>
+          <div class="table-wrap" style="margin-top:28px"><table><thead><tr><th>Installed Cost Benchmark</th><th>Indicative Budget</th></tr></thead><tbody>
+            <tr class="hl"><td>38C Model Y · battery, zero wiring</td><td>€3,999 / unit</td></tr>
+            <tr><td>German wired outdoor LED display</td><td>€5,160 – €6,610 + electrical works</td></tr>
+          </tbody></table></div>
+        </div>
+        <div style="border:1px solid var(--line);background:var(--paper2);padding:18px"><img src="/assets/img/model_y_landscape.jpg" alt="Model Y at a European supermarket entrance" style="width:100%;height:auto;object-fit:contain"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap">
+      <div class="sh reveal">
+        <div><div class="eyebrow" style="color:var(--accent-l)">From Pilot to Chain-Wide Fleet</div><h2 class="d2">A measured rollout, not a leap of faith.</h2></div>
+        <div class="right" style="color:#C4C6C9">Four steps take a single high-traffic door from pilot to a standardised media network across every location.</div>
+      </div>
+      <div class="cred-grid reveal" style="margin-top:0;border-top:1px solid var(--line-d);padding-top:30px">
+        <div class="cred" style="border-top-color:var(--accent)"><b>01 / PILOT</b><h4 class="d3">One or two stores</h4><p>Measure dwell time, creative performance and advertiser interest at the main entrance.</p></div>
+        <div class="cred" style="border-top-color:var(--accent)"><b>02 / CONTENT</b><h4 class="d3">Central playbook</h4><p>Standardise templates, day-part scheduling and brand guardrails across the fleet.</p></div>
+        <div class="cred" style="border-top-color:var(--accent)"><b>03 / MEDIA</b><h4 class="d3">Sell the position</h4><p>Offer entrance airtime to beverage and FMCG partners on a monthly media package.</p></div>
+        <div class="cred" style="border-top-color:var(--accent)"><b>04 / SCALE</b><h4 class="d3">Chain-wide rollout</h4><p>Volume tiers from €3,499/unit (5+ units) with consistent hardware and app control.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="dl-band reveal">
+        <div><div class="eyebrow">Full Financial Model</div><h2 class="d2">See the complete ROI presentation.</h2><p>Pages 13–16 of the trade catalogue cover the European opportunity, dual income model, payback chart, German benchmark and ESG impact.</p></div>
+        <a class="dl-btn" href="/assets/pdf/38C_LED_Display_Catalogue_2026_EN.pdf" download>Download PDF ↓</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <img class="logo" src="/assets/img/38c_logo.png" alt="38C Displays HoReCa logo" width="150">
+        <p class="about">Commercial LED display systems engineered for grocery chains, premium restaurants and hospitality groups.</p>
+        <span class="domain">horeca38c.com</span>
+      </div>
+      <div class="foot-col"><h4>Solutions</h4><a href="/products.html#model-a">E-Poster Model A</a><a href="/products.html#model-y">E-Poster Model Y</a><a href="/products.html#cube">LED Cube</a><a href="/products.html#logo">LED Logo</a><a href="/products.html#tv">LED TV Set</a></div>
+      <div class="foot-col"><h4>Explore</h4><a href="/">Home</a><a href="/products.html">Products &amp; Specifications</a><a href="/roi.html">ROI Calculator</a><a href="/cases.html">Case Archive</a><a href="/about.html">Company &amp; Factory</a><a href="/assets/pdf/38C_LED_Display_Catalogue_2026_EN.pdf" download>Trade Catalogue (PDF)</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 38C Displays HoReCa · Illuminating the Future with Innovation</span><span>Right Size · Right Light · Right Return</span></div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
