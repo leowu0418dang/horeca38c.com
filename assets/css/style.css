@@ -63,6 +63,19 @@ h1,h2,h3,h4,p{margin:0}
 .btn-line.dark:hover{color:var(--accent)}
 .hero-strip{border-top:1px solid rgba(255,255,255,.22);margin-top:64px;padding-top:20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:400 10.5px/1.5 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:#C7C8C5}
 
+/* matrix hero — complete five-product collection visible on first view */
+.hero-matrix{min-height:0;display:block;padding:24px 0 20px;background:linear-gradient(180deg,#141615 0%,#1B1C1E 100%)}
+.hero-matrix::after{display:none}
+.hero-matrix .wrap{padding-top:0;padding-bottom:0}
+.matrix-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px;flex-wrap:wrap;margin-bottom:18px}
+.matrix-head .kicker{margin-bottom:8px}
+.matrix-head h1{font-size:clamp(24px,2.4vw,34px);max-width:860px;letter-spacing:-.042em;line-height:1.08}
+.matrix-head .sub{margin-top:8px;font-size:13px;line-height:1.55;color:#C4C6C9;max-width:720px}
+.matrix-head .hero-actions{margin-top:0;gap:24px;flex-wrap:wrap}
+.matrix-visual{width:100%;background:transparent;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.matrix-visual img{display:block;width:100%;height:min(62vh,620px);object-fit:contain;object-position:center}
+.hero-matrix .hero-strip{margin-top:18px;padding-top:14px}
+
 /* section heads */
 .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
 .sh h2{font-size:clamp(34px,4.2vw,58px);margin-top:16px;max-width:780px}
@@ -260,6 +273,11 @@ tr.hl td{font-weight:600}
   .nav a::after{display:none}
   .hero{min-height:82vh}
   .hero .wrap{padding-top:70px;padding-bottom:40px}
+  .hero-matrix{min-height:0;padding:26px 0 24px}
+  .hero-matrix .wrap{padding-top:0;padding-bottom:0}
+  .matrix-head h1{font-size:28px}
+  .matrix-head .hero-actions{margin-top:18px;gap:18px}
+  .matrix-visual img{height:auto;aspect-ratio:16/9}
   .section{padding:72px 0}
   .p-grid,.cases-grid,.gap-grid,.sector-grid,.cred-grid,.out-grid,.spec-gallery .subs{grid-template-columns:1fr}
   .p-card.wide{grid-column:auto;display:flex;grid-template-columns:none}
